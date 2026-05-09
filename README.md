@@ -9,4 +9,22 @@ Triple-negative breast cancer (TNBC) is an aggressive subtype often resistant to
 ### Datasets required to run the codes
 All associated datasets required to run the R codes and the python notebooks have been deposited in Zenodo: https://doi.org/10.5281/zenodo.14789164
 
+### Publication-ready external validation package
 
+The repository also contains a self-contained external-validation reproducibility package in [code-data-for-submission](./code-data-for-submission). This directory bundles the processed inputs, archived prediction objects, original notebooks, standalone rerun scripts, and pinned Python dependencies for the 30-gene TNBC external-validation analysis.
+
+Quick start:
+
+```bash
+cd code-data-for-submission
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -r code/requirements.txt
+python code/run_external_validation_saved_reference.py --project-root .
+```
+
+For a full model refit with permutation testing, run:
+
+```bash
+python code/run_external_validation_top30.py --project-root . --permutations 100
+```
