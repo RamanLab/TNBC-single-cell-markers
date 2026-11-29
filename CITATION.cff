@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "TNBC TIL markers"
+type: software
+abstract: "Code, processed cohorts and trained models behind a 30-gene tumour-infiltrating-lymphocyte panel that predicts response to neoadjuvant chemotherapy in triple-negative breast cancer."
+authors:
+  - given-names: "Shayantan"
+    family-names: "Banerjee"
+  - given-names: "Vijay K."
+    family-names: "Tiwari"
+  - given-names: "Karthik"
+    family-names: "Raman"
+  - given-names: "Mohammad"
+    family-names: "Inayatullah"
+repository-code: "https://github.com/RamanLab/TNBC-single-cell-markers"
+url: "https://ramanlab.github.io/software/tnbc-single-cell-markers/"
+license: GPL-3.0
+preferred-citation:
+  type: article
+  title: "Tumor-Infiltrating Lymphocytes Display Prognostic Signatures Associated with Chemotherapy Response in TNBC Patients"
+  authors:
+    - given-names: "Shayantan"
+      family-names: "Banerjee"
+    - given-names: "Vijay K."
+      family-names: "Tiwari"
+    - given-names: "Karthik"
+      family-names: "Raman"
+    - given-names: "Mohammad"
+      family-names: "Inayatullah"
+  journal: "iScience"
+  year: 2026
+  volume: "29"
+  start: "116295"
+  doi: "10.1016/j.isci.2026.116295"
+

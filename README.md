@@ -1,4 +1,6 @@
 # TNBC-single-cell-markers
+
+[![Paper](https://img.shields.io/badge/iScience-10.1016%2Fj.isci.2026.116295-2ea44f)](https://doi.org/10.1016/j.isci.2026.116295) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/tnbc-single-cell-markers/)
 Reproducible code for identifying TIL-based markers from single-cell RNA-seq data of TNBC patients
 
 ### Abstract
@@ -28,3 +30,27 @@ For a full model refit with permutation testing, run:
 ```bash
 python code/run_external_validation_top30.py --project-root . --permutations 100
 ```
+
+## Citation
+
+If you use TNBC TIL markers in your work, please cite:
+
+> Shayantan Banerjee, Vijay K. Tiwari, Karthik Raman, Mohammad Inayatullah (2026). Tumor-Infiltrating Lymphocytes Display Prognostic Signatures Associated with Chemotherapy Response in TNBC Patients. *iScience* **29**:116295. [doi:10.1016/j.isci.2026.116295](https://doi.org/10.1016/j.isci.2026.116295)
+
+```bibtex
+@article{Banerjee2026TumorInfiltrating,
+  author  = {Shayantan Banerjee and Vijay K. Tiwari and Karthik Raman and Mohammad Inayatullah},
+  title   = {Tumor-Infiltrating Lymphocytes Display Prognostic Signatures Associated with Chemotherapy Response in TNBC Patients},
+  journal = {iScience},
+  year    = {2026},
+  volume  = {29},
+  pages   = {116295},
+  doi     = {10.1016/j.isci.2026.116295}
+}
+```
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/tnbc-single-cell-markers](https://ramanlab.github.io/software/tnbc-single-cell-markers/): an overview, how others have used it, and related publications
+- **Datasets (Zenodo):** https://doi.org/10.5281/zenodo.14789164
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
